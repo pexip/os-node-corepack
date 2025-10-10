@@ -1,4 +1,4 @@
-node-corepack (0.24.0-5+pexip24u1) pexip; urgency=medium
+node-corepack (0.24.0-5+pexip24u1) pexip-bookworm-nodejs22; urgency=medium
 
   * Prepare Pexip packaging
 
